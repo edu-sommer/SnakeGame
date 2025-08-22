@@ -1,0 +1,7 @@
+../Core/Src/mpu6500.c:17:26:MPU6500_Write_Reg	1
+../Core/Src/mpu6500.c:29:26:MPU6500_Read_Regs	1
+../Core/Src/mpu6500.c:39:19:MPU6500_Init	3
+../Core/Src/mpu6500.c:84:19:MPU6500_Read_Accel	2
+../Core/Src/mpu6500.c:108:19:MPU6500_Read_Gyro	2
+../Core/Src/mpu6500.c:132:19:MPU6500_Read_All	2
+../Core/Src/mpu6500.c:161:19:MPU6500_Read_WhoAmI	1
